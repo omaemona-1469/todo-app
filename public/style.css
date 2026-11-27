@@ -1,0 +1,45 @@
+:root {
+  --bg: #fdfdf8;
+  --fg: #222;
+  --muted: #666;
+  --card: #fff;
+  --border: #ddd;
+  --accent: #2f6f4f;
+  --accent-fg: #fff;
+}
+html.dark {
+  --bg: #1c1c1e;
+  --fg: #f0f0ea;
+  --muted: #aaa;
+  --card: #2c2c2e;
+  --border: #555;
+  --accent: #7fc8a9;
+  --accent-fg: #123;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: system-ui, "Hiragino Kaku Gothic ProN", sans-serif;
+  line-height: 1.6;
+}
+header, main, footer { max-width: 640px; margin: 0 auto; padding: 0 16px; }
+header { padding-top: 24px; }
+h1 { margin: 0; font-size: 1.6rem; }
+.subtitle { color: var(--muted); margin: 4px 0 12px; }
+.theme-form { margin: 0 0 16px; }
+button { cursor: pointer; border-radius: 6px; border: 1px solid var(--border); background: var(--card); color: var(--fg); padding: 6px 12px; }
+.add-form { display: flex; gap: 8px; margin: 16px 0; }
+.add-form input { flex: 1; padding: 8px 10px; border: 1px solid var(--border); border-radius: 6px; background: var(--card); color: var(--fg); font-size: 1rem; }
+.add-form button { background: var(--accent); color: var(--accent-fg); border-color: transparent; font-weight: bold; }
+.count { color: var(--muted); }
+.empty { color: var(--muted); }
+.task-list { list-style: none; padding: 0; }
+.task-list li { display: flex; align-items: center; gap: 8px; background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; margin-bottom: 8px; }
+.task-list li.done .title { text-decoration: line-through; color: var(--muted); }
+.task-list .title { flex: 1; overflow-wrap: anywhere; }
+.task-list time { color: var(--muted); font-size: 0.8rem; white-space: nowrap; }
+.toggle { border: none; background: transparent; font-size: 1.1rem; padding: 2px 4px; }
+.delete { color: #c0392b; }
+footer { color: var(--muted); font-size: 0.85rem; padding-bottom: 32px; }
