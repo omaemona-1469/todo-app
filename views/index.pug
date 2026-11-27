@@ -24,7 +24,7 @@ html(lang="ja", class=theme === 'dark' ? 'dark' : '')
           each task in tasks
             li(class=task.done ? 'done' : '')
               form(action=`/tasks/${task.id}/toggle`, method="post")
-                button.toggle(type="submit", title="完了・未完了を切り替える")= task.done ? '✅' : '⬜'
+                button.toggle(type="submit")= task.done ? '未完了に戻す' : '完了'
               span.title= task.title
               time= task.createdAt.toLocaleString('ja-JP')
               form(action=`/tasks/${task.id}/delete`, method="post")

@@ -40,6 +40,6 @@ button { cursor: pointer; border-radius: 6px; border: 1px solid var(--border); b
 .task-list li.done .title { text-decoration: line-through; color: var(--muted); }
 .task-list .title { flex: 1; overflow-wrap: anywhere; }
 .task-list time { color: var(--muted); font-size: 0.8rem; white-space: nowrap; }
-.toggle { border: none; background: transparent; font-size: 1.1rem; padding: 2px 4px; }
+.toggle { font-size: 0.9rem; padding: 6px 10px; white-space: nowrap; }
 .delete { color: #c0392b; }
 footer { color: var(--muted); font-size: 0.85rem; padding-bottom: 32px; }
